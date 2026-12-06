@@ -1,0 +1,705 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Whiteboard Workspace — SmartBoard Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5f1c5e45d5fb5680===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'on-success': '#032E1F',
+        'warning': '#F59E0B',
+        'on-warning': '#3B2300',
+        'light-primary': '#630ED4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C3AED',
+        'light-on-primary-container': '#EDE0FF',
+        'light-secondary': '#0051D5',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#316BF3',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#005766',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007184',
+        'light-on-tertiary-container': '#B7EFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#1A1B21',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D9D9E1',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FA',
+        'light-surface-container': '#EDEDF5',
+        'light-surface-container-high': '#E8E7EF',
+        'light-surface-container-highest': '#E2E2E9',
+        'light-on-surface': '#1A1B21',
+        'light-surface-variant': '#E9DEF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7487',
+        'light-outline-variant': '#CCC3D8',
+        'light-inverse-surface': '#2E3036',
+        'light-inverse-on-surface': '#F0F0F7',
+        'light-inverse-primary': '#D2BBFF',
+        'dark-primary': '#D2BBFF',
+        'dark-on-primary': '#3F008E',
+        'dark-primary-container': '#7C3AED',
+        'dark-on-primary-container': '#EDE0FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#CDD7FF',
+        'dark-tertiary': '#4CD7F6',
+        'dark-on-tertiary': '#003640',
+        'dark-tertiary-container': '#007184',
+        'dark-on-tertiary-container': '#B7EFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111318',
+        'dark-on-background': '#E2E2E9',
+        'dark-surface': '#111318',
+        'dark-surface-dim': '#111318',
+        'dark-surface-bright': '#37393F',
+        'dark-surface-container-lowest': '#0C0E13',
+        'dark-surface-container-low': '#1A1B21',
+        'dark-surface-container': '#1E2025',
+        'dark-surface-container-high': '#282A2F',
+        'dark-surface-container-highest': '#33353A',
+        'dark-on-surface': '#E2E2E9',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D8',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E2E2E9',
+        'dark-inverse-on-surface': '#2E3036',
+        'dark-inverse-primary': '#732EE4',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .canvas-dots-dark {
+      background-color: #0C0E13;
+      background-image: radial-gradient(#282A2F 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+    .canvas-dots-whiteboard {
+      background-color: #F9F9FF;
+      background-image: radial-gradient(#CCC3D8 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+    .canvas-dots-blackboard {
+      background-color: #14171A;
+      background-image: radial-gradient(#2E3036 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+    .canvas-dots-greenboard {
+      background-color: #122923;
+      background-image: radial-gradient(#1F443A 1.25px, transparent 1.25px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Studio Toolbar -->
+    <header class="z-30 bg-light-surface-container-low dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+
+      <!-- Left: Back + Project Name + Save Status -->
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../main-dashboard/MainDashboard.html" aria-label="Back to Dashboard" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[16px]">space_dashboard</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface leading-tight" data-design-text-token="title-md">Physics 101 — Projectile Motion</span>
+            <div class="flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Saved · Cloud Synced</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center: Undo/Redo & Zoom -->
+      <div class="flex items-center gap-gutter-sm">
+        <div class="inline-flex items-center rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-0.5">
+          <button id="btn-undo" type="button" aria-label="Undo" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]">undo</span>
+          </button>
+          <button id="btn-redo" type="button" aria-label="Redo" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]">redo</span>
+          </button>
+        </div>
+
+        <div class="inline-flex items-center rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-0.5">
+          <button id="zoom-out" type="button" aria-label="Zoom out" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[16px]">remove</span>
+          </button>
+          <span id="zoom-display" class="px-2 font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">100%</span>
+          <button id="zoom-in" type="button" aria-label="Zoom in" class="inline-flex items-center justify-center w-8 h-8 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[16px]">add</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right: Studio Actions -->
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <button id="ai-toggle" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-primary dark:text-dark-primary hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+          <span class="hidden sm:inline font-label text-label-lg" data-design-text-token="label-lg">AI Tutor</span>
+        </button>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container hover:opacity-90 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">present_to_all</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Present</span>
+        </button>
+
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-highest dark:hover:bg-dark-surface-container-highest transition-colors duration-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Share</span>
+        </button>
+
+        <button type="button" aria-label="Export PNG" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]">download</span>
+        </button>
+
+        <button type="button" aria-label="Fullscreen" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]">fullscreen</span>
+        </button>
+
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYuNzHY2n9U2veObTpY-uQVNSmRk8TS33lbPutxvDcMcN_sP1nNTGe2m6bYYTlDsgXNY7oMIjY8tNdMmuyfufr4P_bPi5YER1tfAaZyoiEpwTsfiFMhf7N6tBjdVv5RKPad00YpoJevH27YeEhfseqJa7wh7kqb7uKCbzqwj5e15lXpQJ1Ifo3yAYiRO73peA57PQ5xkjRQy8ExFhcA8IZt5vNBugL-1WvWMI9YxickSOcnCKtmFp14Q" alt="Dr. Aris Thorne" class="w-8 h-8 rounded-full object-cover border border-light-outline-variant dark:border-dark-outline-variant" data-stitch-original-src="17df7a4f7f940434===../../images/avatar_educator.jpg">
+      </div>
+    </header>
+
+    <!-- Main Workspace Body -->
+    <div class="flex-1 flex min-h-[760px] relative">
+
+      <!-- Left Drawing Toolbar -->
+      <aside aria-label="Drawing tools" class="w-14 shrink-0 bg-light-surface-container-low dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant py-3 flex flex-col items-center gap-1.5 z-20">
+        <button data-tool="select" type="button" aria-label="Select tool" title="Select (V)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">arrow_selector_tool</span>
+        </button>
+        <button data-tool="pen" type="button" aria-label="Pen tool" aria-pressed="true" title="Pen (P)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">draw</span>
+        </button>
+        <button data-tool="pencil" type="button" aria-label="Pencil tool" title="Pencil" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">edit</span>
+        </button>
+        <button data-tool="highlighter" type="button" aria-label="Highlighter tool" title="Highlighter (H)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">ink_highlighter</span>
+        </button>
+        <button data-tool="eraser" type="button" aria-label="Eraser tool" title="Eraser (E)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">ink_eraser</span>
+        </button>
+
+        <div class="w-7 h-px bg-light-outline-variant dark:bg-dark-outline-variant my-1"></div>
+
+        <button data-tool="text" type="button" aria-label="Text tool" title="Text (T)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">title</span>
+        </button>
+        <button data-tool="shapes" type="button" aria-label="Shapes tool" title="Shapes (S)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">category</span>
+        </button>
+        <button data-tool="sticky" type="button" aria-label="Sticky note tool" title="Sticky Note" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">sticky_note_2</span>
+        </button>
+        <button data-tool="image" type="button" aria-label="Insert image" title="Insert Image" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">image</span>
+        </button>
+        <button data-tool="equation" type="button" aria-label="Equation tool" title="Equation Editor" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">functions</span>
+        </button>
+
+        <div class="w-7 h-px bg-light-outline-variant dark:bg-dark-outline-variant my-1"></div>
+
+        <button data-tool="hand" type="button" aria-label="Hand pan tool" title="Pan Canvas (Space)" class="tool-btn inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">pan_tool</span>
+        </button>
+      </aside>
+
+      <!-- Center Interactive Canvas Stage -->
+      <main id="canvas-stage" class="flex-1 relative overflow-hidden canvas-dots-dark flex items-center justify-center p-gutter-lg">
+
+        <!-- Pre-rendered Interactive Lesson Content -->
+        <div id="canvas-content" class="relative w-full max-w-3xl flex flex-col gap-gutter-lg pointer-events-none select-none z-10">
+          <!-- Lesson Header -->
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-mono-sm text-dark-tertiary" data-design-text-token="mono-sm">LECTURE 04 · KINEMATICS</span>
+              <h1 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">2D Projectile Trajectory</h1>
+            </div>
+            <!-- Sticky Note -->
+            <div class="p-3 rounded bg-dark-surface-container-high border border-dark-tertiary/50 max-w-[220px]">
+              <p class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Note: Air resistance neglected for ideal parabolic arc.</p>
+            </div>
+          </div>
+
+          <!-- Vector Trajectory Diagram (Crisp Inline SVG) -->
+          <div class="p-gutter-md rounded-md bg-dark-surface-container-low/80 border border-dark-outline-variant">
+            <svg viewBox="0 0 680 260" class="w-full h-auto" aria-label="Projectile motion trajectory diagram">
+              <!-- Axes -->
+              <line x1="48" y1="220" x2="640" y2="220" stroke="#958DA1" stroke-width="1.5"></line>
+              <line x1="48" y1="220" x2="48" y2="24" stroke="#958DA1" stroke-width="1.5"></line>
+              <text x="646" y="224" fill="#CCC3D8" font-size="12" font-family="Spline Sans Mono">x (m)</text>
+              <text x="36" y="16" fill="#CCC3D8" font-size="12" font-family="Spline Sans Mono">y (m)</text>
+
+              <!-- Parabolic Curve -->
+              <path d="M 48 220 Q 330 -20 612 220" fill="none" stroke="#4CD7F6" stroke-width="3" stroke-linecap="round"></path>
+
+              <!-- Initial Velocity Vector -->
+              <line x1="48" y1="220" x2="145" y2="112" stroke="#D2BBFF" stroke-width="2.5"></line>
+              <polygon points="148,108 137,113 144,120" fill="#D2BBFF"></polygon>
+              <text x="108" y="128" fill="#D2BBFF" font-size="13" font-family="Spline Sans Mono">v₀ = 24 m/s</text>
+
+              <!-- Max Height Marker -->
+              <line x1="330" y1="100" x2="330" y2="220" stroke="#B4C5FF" stroke-width="1.5" stroke-dasharray="5 5"></line>
+              <circle cx="330" cy="100" r="5" fill="#7C3AED" stroke="#EDE0FF" stroke-width="2"></circle>
+              <text x="342" y="106" fill="#B4C5FF" font-size="12" font-family="Spline Sans Mono">H_max (v_y = 0)</text>
+
+              <!-- Range Marker -->
+              <circle cx="612" cy="220" r="4.5" fill="#4CD7F6"></circle>
+              <text x="580" y="242" fill="#4CD7F6" font-size="12" font-family="Spline Sans Mono">R = 58.7 m</text>
+            </svg>
+          </div>
+
+          <!-- Selected Equation Block with Floating Selection Controls -->
+          <div class="relative self-start">
+            <!-- Floating Selection Toolbar -->
+            <div class="mb-2 inline-flex items-center gap-1 px-2 py-1 rounded bg-dark-surface-container-high border border-dark-secondary shadow-sm pointer-events-auto">
+              <span class="font-mono text-mono-sm text-dark-secondary px-1.5" data-design-text-token="mono-sm">Equation</span>
+              <span class="w-px h-4 bg-dark-outline-variant"></span>
+              <button type="button" aria-label="Duplicate equation" class="p-1 rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface">
+                <span class="material-symbols-outlined text-[16px]">content_copy</span>
+              </button>
+              <button type="button" aria-label="Lock object" class="p-1 rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface">
+                <span class="material-symbols-outlined text-[16px]">lock_open</span>
+              </button>
+              <button type="button" aria-label="Delete object" class="p-1 rounded-sm text-dark-error hover:opacity-80">
+                <span class="material-symbols-outlined text-[16px]">delete</span>
+              </button>
+            </div>
+
+            <!-- Selected Box -->
+            <div class="px-5 py-3 rounded bg-dark-surface-container border-2 border-dark-secondary relative">
+              <span class="absolute -top-1.5 -left-1.5 w-2.5 h-2.5 rounded-sm bg-dark-on-surface border border-dark-secondary"></span>
+              <span class="absolute -top-1.5 -right-1.5 w-2.5 h-2.5 rounded-sm bg-dark-on-surface border border-dark-secondary"></span>
+              <span class="absolute -bottom-1.5 -left-1.5 w-2.5 h-2.5 rounded-sm bg-dark-on-surface border border-dark-secondary"></span>
+              <span class="absolute -bottom-1.5 -right-1.5 w-2.5 h-2.5 rounded-sm bg-dark-on-surface border border-dark-secondary"></span>
+              <p class="font-mono text-title-lg text-dark-on-surface tabular-nums" data-design-text-token="title-lg">y(x) = x · tan(θ) − (g · x²) / (2 · v₀² · cos²(θ))</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive HTML5 Freehand Drawing Canvas -->
+        <canvas id="draw-canvas" class="absolute inset-0 w-full h-full cursor-crosshair z-10"></canvas>
+
+        <!-- Floating AI Tutor Quick Drawer (Hidden by default, toggled from top bar) -->
+        <div id="ai-panel" class="hidden absolute right-4 top-4 w-80 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm z-30 shadow-lg">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary">auto_awesome</span>
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">AI Teaching Assistant</span>
+            </div>
+            <button id="ai-close" type="button" aria-label="Close AI assistant" class="p-1 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Ask me to derive the range formula, generate a 3-question quiz, or summarize this board.
+          </p>
+          <div class="flex items-center gap-2">
+            <input type="text" placeholder="Ask about this board..." class="flex-1 px-3 py-1.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+            <button type="button" aria-label="Send prompt" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+              <span class="material-symbols-outlined text-[18px]">send</span>
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <!-- Right Properties & Layers Inspector -->
+      <aside aria-label="Properties inspector" class="hidden lg:flex w-72 shrink-0 bg-light-surface-container-low dark:bg-dark-surface-container-low border-l border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex-col gap-gutter-md z-20">
+
+        <!-- Inspector Tabs -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-md">
+          <div role="tablist" aria-label="Inspector sections" class="grid grid-cols-3 p-1 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant gap-1">
+            <button role="tab" id="tab-props" aria-selected="true" aria-controls="panel-props" tabindex="0" class="inspector-tab px-2 py-1.5 rounded-sm bg-light-surface-container-highest dark:bg-dark-surface-container-highest text-light-on-surface dark:text-dark-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Properties</span>
+            </button>
+            <button role="tab" id="tab-layers" aria-selected="false" aria-controls="panel-layers" tabindex="-1" class="inspector-tab px-2 py-1.5 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Layers</span>
+            </button>
+            <button role="tab" id="tab-canvas" aria-selected="false" aria-controls="panel-canvas" tabindex="-1" class="inspector-tab px-2 py-1.5 rounded-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Canvas</span>
+            </button>
+          </div>
+
+          <!-- Panel: Properties -->
+          <div role="tabpanel" id="panel-props" aria-labelledby="tab-props" class="inspector-panel flex flex-col gap-gutter-md">
+            <!-- Stroke Color -->
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Stroke Color</span>
+              <div class="flex items-center gap-2">
+                <button data-color="#4CD7F6" type="button" aria-label="Cyan stroke" class="color-swatch w-7 h-7 rounded-full bg-dark-tertiary ring-2 ring-offset-2 ring-offset-dark-surface-container-low ring-dark-on-surface"></button>
+                <button data-color="#D2BBFF" type="button" aria-label="Purple stroke" class="color-swatch w-7 h-7 rounded-full bg-dark-primary"></button>
+                <button data-color="#B4C5FF" type="button" aria-label="Blue stroke" class="color-swatch w-7 h-7 rounded-full bg-dark-secondary"></button>
+                <button data-color="#10B981" type="button" aria-label="Emerald stroke" class="color-swatch w-7 h-7 rounded-full bg-success"></button>
+                <button data-color="#F59E0B" type="button" aria-label="Amber stroke" class="color-swatch w-7 h-7 rounded-full bg-warning"></button>
+                <button data-color="#E2E2E9" type="button" aria-label="White stroke" class="color-swatch w-7 h-7 rounded-full bg-dark-on-surface"></button>
+              </div>
+            </div>
+
+            <!-- Stroke Size -->
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Stroke Size</span>
+                <span id="stroke-size-label" class="font-mono text-mono-sm text-light-tertiary dark:text-dark-tertiary tabular-nums" data-design-text-token="mono-sm">3px</span>
+              </div>
+              <div class="grid grid-cols-4 gap-1.5">
+                <button data-size="2" type="button" class="size-btn py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">2px</button>
+                <button data-size="3" type="button" class="size-btn py-1.5 rounded bg-light-surface-container-highest dark:bg-dark-surface-container-highest border border-light-primary dark:border-dark-primary font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface">3px</button>
+                <button data-size="6" type="button" class="size-btn py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">6px</button>
+                <button data-size="12" type="button" class="size-btn py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">12px</button>
+              </div>
+            </div>
+
+            <!-- Text Formatting -->
+            <div class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Text Formatting</span>
+              <div class="grid grid-cols-4 gap-1.5">
+                <button type="button" aria-label="Bold" class="py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+                  <span class="material-symbols-outlined text-[16px]">format_bold</span>
+                </button>
+                <button type="button" aria-label="Italic" class="py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+                  <span class="material-symbols-outlined text-[16px]">format_italic</span>
+                </button>
+                <button type="button" aria-label="Align left" class="py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+                  <span class="material-symbols-outlined text-[16px]">format_align_left</span>
+                </button>
+                <button type="button" aria-label="Align center" class="py-1.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+                  <span class="material-symbols-outlined text-[16px]">format_align_center</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel: Layers -->
+          <div role="tabpanel" id="panel-layers" aria-labelledby="tab-layers" class="inspector-panel hidden flex flex-col gap-2">
+            <div class="p-2.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-secondary dark:border-dark-secondary flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-dark-secondary">functions</span>
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Equation Block</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant">visibility</span>
+            </div>
+            <div class="p-2.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-dark-tertiary">show_chart</span>
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Trajectory Curve</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant">visibility</span>
+            </div>
+            <div class="p-2.5 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-dark-primary">sticky_note_2</span>
+                <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Lecture Sticky Note</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant dark:text-dark-on-surface-variant">visibility</span>
+            </div>
+          </div>
+
+          <!-- Panel: Canvas Background -->
+          <div role="tabpanel" id="panel-canvas" aria-labelledby="tab-canvas" class="inspector-panel hidden flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Board Surface</span>
+              <div class="grid grid-cols-2 gap-2">
+                <button data-board="dark" type="button" class="board-theme-btn p-2 rounded bg-dark-surface-container-lowest border border-dark-primary text-dark-on-surface font-label text-label-sm">Dark Studio</button>
+                <button data-board="whiteboard" type="button" class="board-theme-btn p-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm">Whiteboard</button>
+                <button data-board="blackboard" type="button" class="board-theme-btn p-2 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-label text-label-sm">Blackboard</button>
+                <button data-board="greenboard" type="button" class="board-theme-btn p-2 rounded bg-dark-tertiary-container border border-dark-outline-variant text-dark-on-tertiary-container font-label text-label-sm">Greenboard</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Bottom Page Navigation Bar -->
+    <footer class="z-30 bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="prev-page" type="button" aria-label="Previous page" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+        </button>
+        <span id="page-indicator" class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface tabular-nums" data-design-text-token="mono-sm">Page 1 / 4</span>
+        <button id="next-page" type="button" aria-label="Next page" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+        </button>
+
+        <div class="w-px h-5 bg-light-outline-variant dark:bg-dark-outline-variant mx-1"></div>
+
+        <button id="add-page" type="button" class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-sm">Add Page</span>
+        </button>
+      </div>
+
+      <!-- Page Thumbnails Strip -->
+      <div class="hidden sm:flex items-center gap-1.5">
+        <button type="button" class="px-2.5 py-1 rounded-sm bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-mono text-mono-sm tabular-nums">1</button>
+        <button type="button" class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-sm tabular-nums">2</button>
+        <button type="button" class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-sm tabular-nums">3</button>
+        <button type="button" class="px-2.5 py-1 rounded-sm bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface-variant dark:text-dark-on-surface-variant font-mono text-mono-sm tabular-nums">4</button>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="clear-ink" type="button" class="px-2.5 py-1 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">Clear Ink</span>
+        </button>
+        <span class="font-mono text-mono-sm text-light-tertiary dark:text-dark-tertiary tabular-nums" data-design-text-token="mono-sm">100%</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('draw-canvas');
+      const stage = document.getElementById('canvas-stage');
+      if (!canvas || !stage) return;
+
+      const ctx = canvas.getContext('2d');
+      let drawing = false;
+      let activeTool = 'pen';
+      let strokeColor = '#4CD7F6';
+      let strokeSize = 3;
+      let zoom = 100;
+      let currentPage = 1;
+      let totalPages = 4;
+
+      function resizeCanvas() {
+        const rect = stage.getBoundingClientRect();
+        canvas.width = rect.width;
+        canvas.height = rect.height;
+      }
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      function getPos(e) {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return { x: clientX - rect.left, y: clientY - rect.top };
+      }
+
+      function startDraw(e) {
+        if (activeTool === 'select' || activeTool === 'hand') return;
+        drawing = true;
+        const pos = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(pos.x, pos.y);
+      }
+
+      function moveDraw(e) {
+        if (!drawing) return;
+        const pos = getPos(e);
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        if (activeTool === 'eraser') {
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.lineWidth = strokeSize * 4;
+        } else if (activeTool === 'highlighter') {
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.strokeStyle = strokeColor + '55';
+          ctx.lineWidth = strokeSize * 4;
+        } else {
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.strokeStyle = strokeColor;
+          ctx.lineWidth = strokeSize;
+        }
+        ctx.lineTo(pos.x, pos.y);
+        ctx.stroke();
+      }
+
+      function endDraw() {
+        drawing = false;
+        ctx.closePath();
+      }
+
+      canvas.addEventListener('mousedown', startDraw);
+      canvas.addEventListener('mousemove', moveDraw);
+      window.addEventListener('mouseup', endDraw);
+      canvas.addEventListener('touchstart', startDraw, { passive: true });
+      canvas.addEventListener('touchmove', moveDraw, { passive: true });
+      window.addEventListener('touchend', endDraw);
+
+      // Tool switching
+      document.querySelectorAll('.tool-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.tool-btn').forEach(function (b) {
+            b.classList.remove('bg-light-primary-container', 'dark:bg-dark-primary-container', 'text-light-on-primary-container', 'dark:text-dark-on-primary-container');
+            b.classList.add('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('bg-light-primary-container', 'dark:bg-dark-primary-container', 'text-light-on-primary-container', 'dark:text-dark-on-primary-container');
+          btn.classList.remove('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          btn.setAttribute('aria-pressed', 'true');
+          activeTool = btn.getAttribute('data-tool') || 'pen';
+        });
+      });
+
+      // Inspector tabs
+      document.querySelectorAll('.inspector-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('.inspector-tab').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-light-surface-container-highest', 'dark:bg-dark-surface-container-highest', 'text-light-on-surface', 'dark:text-dark-on-surface');
+            t.classList.add('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('bg-light-surface-container-highest', 'dark:bg-dark-surface-container-highest', 'text-light-on-surface', 'dark:text-dark-on-surface');
+          tab.classList.remove('text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+
+          const targetId = tab.getAttribute('aria-controls');
+          document.querySelectorAll('.inspector-panel').forEach(function (p) {
+            p.classList.toggle('hidden', p.id !== targetId);
+          });
+        });
+      });
+
+      // Color swatches
+      document.querySelectorAll('.color-swatch').forEach(function (swatch) {
+        swatch.addEventListener('click', function () {
+          strokeColor = swatch.getAttribute('data-color') || '#4CD7F6';
+          document.querySelectorAll('.color-swatch').forEach(function (s) {
+            s.classList.remove('ring-2', 'ring-offset-2', 'ring-offset-dark-surface-container-low', 'ring-dark-on-surface');
+          });
+          swatch.classList.add('ring-2', 'ring-offset-2', 'ring-offset-dark-surface-container-low', 'ring-dark-on-surface');
+        });
+      });
+
+      // Stroke size
+      document.querySelectorAll('.size-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          strokeSize = Number(btn.getAttribute('data-size') || 3);
+          const lbl = document.getElementById('stroke-size-label');
+          if (lbl) lbl.textContent = strokeSize + 'px';
+        });
+      });
+
+      // Board surface theme
+      document.querySelectorAll('.board-theme-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const mode = btn.getAttribute('data-board');
+          stage.classList.remove('canvas-dots-dark', 'canvas-dots-whiteboard', 'canvas-dots-blackboard', 'canvas-dots-greenboard');
+          stage.classList.add('canvas-dots-' + mode);
+        });
+      });
+
+      // AI Tutor panel toggle
+      const aiPanel = document.getElementById('ai-panel');
+      const aiToggle = document.getElementById('ai-toggle');
+      const aiClose = document.getElementById('ai-close');
+      if (aiToggle && aiPanel) {
+        aiToggle.addEventListener('click', function () { aiPanel.classList.toggle('hidden'); });
+      }
+      if (aiClose && aiPanel) {
+        aiClose.addEventListener('click', function () { aiPanel.classList.add('hidden'); });
+      }
+
+      // Zoom & Pages
+      const zoomDisplay = document.getElementById('zoom-display');
+      document.getElementById('zoom-in')?.addEventListener('click', function () {
+        zoom = Math.min(200, zoom + 10);
+        if (zoomDisplay) zoomDisplay.textContent = zoom + '%';
+      });
+      document.getElementById('zoom-out')?.addEventListener('click', function () {
+        zoom = Math.max(50, zoom - 10);
+        if (zoomDisplay) zoomDisplay.textContent = zoom + '%';
+      });
+
+      const pageInd = document.getElementById('page-indicator');
+      document.getElementById('add-page')?.addEventListener('click', function () {
+        totalPages += 1;
+        currentPage = totalPages;
+        if (pageInd) pageInd.textContent = 'Page ' + currentPage + ' / ' + totalPages;
+      });
+      document.getElementById('clear-ink')?.addEventListener('click', function () {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      });
+    })();
+  </script>
+
+
+</body></html>

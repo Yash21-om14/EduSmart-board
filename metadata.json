@@ -1,0 +1,6 @@
+{
+  "name": "SmartBoard Studio",
+  "description": "Interactive digital whiteboard workspace for STEM instruction, freehand vector sketching, equation blocks, multi-page lecture boards, and AI teaching assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
